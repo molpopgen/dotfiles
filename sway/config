@@ -10,6 +10,9 @@
 exec eval $(gnome-keyring-daemon --start)
 exec export SSH_AUTH_SOCK
 
+# Start the backup system
+exec /usr/libexec/deja-dup/deja-dup-monitor
+
 font pango:FiraCode Medium 10
 
 default_border none
